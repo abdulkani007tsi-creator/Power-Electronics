@@ -93,7 +93,7 @@ TABULAR COLUMN:
     <th>t (ms)</th>
     <th>Vm (V)</th>
     <th>t (ms)</th>
-    <th>Vm (V)</th>
+    <th>Vm (V)</th> 
     <th>t (ms)</th>
   </tr>
   <tr>
